@@ -1,5 +1,11 @@
 # Biketeam documentation
 
+## Intégration Mapbox
+
+Il est fortement recommandé d'utiliser l'intégration Mapbox pour avoir des fonds de carte plus propre. Pour cela, créer un compte sur Mapbox et récupérer l'API token.
+
+Dans l'administration Biketeam section Intégration, saisissez le token Mapbox.
+
 ## Intégration Facebook
 
 L'intégration avec Facebook permet d'envoyer vers un flux facebook les rides et les publications de biketeam.
